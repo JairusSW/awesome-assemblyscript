@@ -93,6 +93,8 @@ Inspired by https://github.com/sindresorhus/awesome
 - [VectorEngine](https://github.com/battlelinegames/VectorEngine) - Vector rendering engine.
 - [ASWebGLue](https://github.com/battlelinegames/ASWebGLue) - WebGL bindings.
 - [koora](https://github.com/mrchantey/koora) - 3D game framework.
+- [amxts](https://github.com/amxts/amxts) - Counter-Strike 1.6 server plugin toolchain using patched AssemblyScript and WAMR AOT. (Node.js 24+ for authoring; Windows or Linux with AMX Mod X 1.9+ on the server.)
+- [WASM-AD](https://github.com/raskell-io/wasm-ad) - Fantasy console with an AssemblyScript cartridge SDK, browser player, and deterministic replays. (Draft specification; SDK targets AssemblyScript 0.28.x.)
 
 ### Testing
 
