@@ -105,6 +105,7 @@ Inspired by https://github.com/sindresorhus/awesome
 
 - [as-bignum](https://github.com/MaxGraey/as-bignum) - Fixed-size big numbers.
 - [as-big](https://github.com/ttulka/as-big) - Arbitrary-precision decimal arithmetic.
+- [xjb-as](https://github.com/JairusSW/xjb-as) - Shortest round-trip f32 and f64 formatting with ECMAScript notation and optional UTF-16 buffer output.
 - [as-bigint](https://github.com/polywrap/as-bigint) - Big integer math.
 - [as-bignumber](https://github.com/polywrap/as-bignumber) - Arbitrary precision integers and decimals.
 - [as-mpz](https://github.com/Hypercubed/as-mpz) - Arbitrary-precision integer library.
@@ -116,6 +117,7 @@ Inspired by https://github.com/sindresorhus/awesome
 ### Build Tools
 
 - [WARPO](https://github.com/wasm-ecosystem/warpo) - Optimizing AssemblyScript-to-WebAssembly compiler. (Check compatibility with existing `asc` transforms.)
+- [as-simd](https://github.com/JairusSW/as-simd) - Portable vector APIs with a compiler transform, WebAssembly SIMD, and SWAR fallbacks. (Check transform compatibility with your compiler.)
 
 ### I/O
 
