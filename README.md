@@ -72,7 +72,7 @@ Inspired by https://github.com/sindresorhus/awesome
 
 ### Backend
 
-- [as-lunatic](https://github.com/lunatic-solutions/as-lunatic) - High-level AssemblyScript bindings for Lunatic.
+- [as-lunatic](https://github.com/lunatic-solutions/as-lunatic) - AssemblyScript wrappers for Lunatic syscalls. (Requires the Lunatic runtime.)
 
 ### Serialization
 
@@ -119,7 +119,7 @@ Inspired by https://github.com/sindresorhus/awesome
 
 ### I/O
 
-- [wipc](https://github.com/JairusSW/wipc) - Frame-based socket and rpc over stdio. Supports any runtime.
+- [wipc](https://github.com/JairusSW/wipc) - Binary framing over stdin and stdout, with an AssemblyScript WASI guest library.
 
 ### Memory
 
@@ -136,7 +136,7 @@ Inspired by https://github.com/sindresorhus/awesome
 
 ### Lunatic VM
 
-- [as-lunatic](https://github.com/lunatic-solutions/as-lunatic) - WASI-like runtime with processes, IPC, networking, and distribution.
+- [Lunatic](https://github.com/lunatic-solutions/lunatic) - WebAssembly runtime with Erlang-style processes, message passing, and networking.
 
 ---
 
