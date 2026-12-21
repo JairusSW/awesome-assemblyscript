@@ -154,3 +154,8 @@ Inspired by https://github.com/sindresorhus/awesome
 - [gomoku-wasm](https://github.com/jolestar/gomoku-wasm) - Gomoku engine.
 - [2d-videogame-in-assemblyscript](https://github.com/ttulka/2d-videogame-in-assemblyscript) - 2D platformer.
 
+## Resources
+
+- [Getting started](https://www.assemblyscript.org/getting-started.html) - Official guide to setting up a project and building and loading your first WebAssembly module.
+- [Using the compiler](https://www.assemblyscript.org/compiler.html) - Reference for `asc` options, configuration, host bindings, and transforms.
+- [Built with AssemblyScript](https://www.assemblyscript.org/built-with-assemblyscript.html) - Official ecosystem directory of AssemblyScript libraries and projects.
